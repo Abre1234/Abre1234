@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/Abre1234/">LinkedIn</a> •
 
-  <a href="https://t.me/Abree1234">Telegram</a>
+
 </p>
 
 ---
