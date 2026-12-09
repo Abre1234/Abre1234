@@ -1,64 +1,55 @@
 
-# Hi, I'm Abraraw Ayal Kidanu 👋
+<h1 align="center">Hi, I'm Abraraw Ayal 👋</h1>
 
-**MSc Artificial Intelligence & Data Science | Graduate Assistant @ Bahir Dar University | Applied AI & Machine Learning**
+<h3 align="center">MSc AI & Data Science | Graduate Assistant @ Bahir Dar University 🇪🇹</h3>
 
-I'm a Data Science graduate currently pursuing an MSc in Artificial Intelligence and Data Science at Bahir Dar University, Ethiopia.
+<p align="center">
+  Building with data, exploring AI, and solving real-world problems.
+</p>
 
-I'm passionate about applying AI and machine learning to real-world problems, exploring research opportunities, and building practical, data-driven solutions.
-
-## 🔬 Research & Technical Interests
-
-- Applied Artificial Intelligence and Machine Learning
-- Deep Learning and Explainable AI (XAI)
-- Natural Language Processing (NLP)
-- Low-resource Language Technologies
-- Statistical Learning and Data Science
-- AI-powered Applications and Intelligent Systems
-
-## 🛠️ Technologies & Tools
-
-- **Programming:** Python, SQL, R, JavaScript
-- **Data Science:** Pandas, NumPy, SciPy, Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn, TensorFlow, PyTorch, Keras
-- **AI & Development:** SHAP, Streamlit, Gradio, FastAPI
-- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab, VS Code, Docker, Power BI
-
-## 🚀 Projects & Experience
-
-
-
-- **[Credit Risk Prediction with Explainable AI](https://github.com/Abre1234/credit-risk-xai)** – End-to-end machine learning pipeline for credit risk prediction with SHAP-based explanations.
-- **[Weather Temperature Forecasting with GRU](https://github.com/Abre1234/Weather-Temperature-Forecasting-with-GRU)** – Time-series forecasting using recurrent neural networks.
-- **[Student Attendance Using CNN](https://github.com/Abre1234/Student_Attendance_Using_CNN)** – Computer vision application for student attendance.
-- **[Government Excel Duplicate Cleaner](https://github.com/Abre1234/gov-excel-duplicate-cleaner)** – Python tool for detecting and cleaning duplicate records in Excel datasets.
-- **[Government Workforce SQL Analysis](https://github.com/Abre1234/g-workforce-sql)** – SQL-based workforce data analysis.
-- **[AI Career Navigator for Youth](https://github.com/Abre1234/AI-Career-Navigator-for-Youth)** – AI-based career guidance project.
-- **[R Data Cleaning & EDA](https://github.com/Abre1234/R_Project)** – Data quality management, statistical analysis, and visualization using R.
-
-### Currently Exploring & Building
-
-- **StockMind AI** – Exploring AI-powered business intelligence, sales analytics, and inventory forecasting for local businesses.
-- **EduGuide AI** – Exploring AI-powered educational assistance for secondary school students.
-- **Amharic NLP & Speech Technologies** – Researching natural language processing and speech technologies for low-resource languages.
-- **AI Agents & Intelligent Applications** – Exploring agent architectures and practical AI applications.
-
-## 📚 Currently Learning
-
-- Advanced Machine Learning and Deep Learning
-- Natural Language Processing and low-resource language research
-- Research methodology and responsible AI
-- Scalable AI applications and product development
-
-## 🤝 Let's Connect
-
-I'm always open to connecting with researchers, developers, students, and technology enthusiasts to exchange knowledge and collaborate.
-
-- **LinkedIn:** [Abraraw Ayal](https://www.linkedin.com/in/Abre1234/)
-- **Portfolio:** [Personal Website](https://abre1234.github.io/Portfolio2/)
-- **Telegram:** [@Abree1234](https://t.me/Abree1234)
-- **Email:** abrarawayu@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/Abre1234/">LinkedIn</a> •
+  <a href="https://abre1234.github.io/Portfolio2/">Portfolio</a> •
+  <a href="https://t.me/Abree1234">Telegram</a>
+</p>
 
 ---
 
-*Always learning, building, researching, and sharing.* 🚀
+### 🧠 About Me
+
+- 🎓 BSc in Data Science | MSc student in AI & Data Science
+- 👨‍🏫 Graduate Assistant at Bahir Dar University
+- 🔬 Interested in Applied AI, ML, NLP, and XAI
+- 🌍 Exploring practical AI solutions and research
+
+### ⚙️ Tech Stack
+
+**Languages:** Python · SQL · R · JavaScript
+
+**Data & ML:** Pandas · NumPy · Scikit-learn · TensorFlow · PyTorch
+
+**Development:** FastAPI · Streamlit · Gradio · Git · Docker
+
+### 🚀 Selected Work
+
+**Completed**
+- [Credit Risk XAI](https://github.com/Abre1234/credit-risk-xai) — Explainable ML and SHAP
+- [Weather Forecasting](https://github.com/Abre1234/Weather-Temperature-Forecasting-with-GRU) — GRU-based time-series forecasting
+- [Student Attendance CNN](https://github.com/Abre1234/Student_Attendance_Using_CNN) — Computer vision
+- [Excel Duplicate Cleaner](https://github.com/Abre1234/gov-excel-duplicate-cleaner) — Python data-cleaning tool
+- [Workforce SQL](https://github.com/Abre1234/g-workforce-sql) — SQL analytics
+
+**Currently Exploring**
+- 📦 StockMind AI — AI-powered business intelligence and inventory forecasting
+- 🎓 EduGuide AI — AI-powered educational assistance
+- 🗣️ Amharic NLP — Low-resource language and speech technologies
+
+### 🌱 Currently Learning
+
+Machine Learning • Deep Learning • NLP • Research Methodology • AI Agents
+
+---
+
+<p align="center">
+  <i>Always learning. Always building. Always exploring. 🚀</i>
+</p>
